@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>My First Website</title>
+</head>
+
+<body>
+
+<h1>Welcome to My Website</h1>
+<p>Assalam o Alaikum! Ye meri first website hai.</p>
+
+<h2>About Me</h2>
+<p>Mera naam Shaharyar hai aur mujhe technology aur games pasand hain.</p>
+
+<h2>Contact</h2>
+<p>Email: example@gmail.com</p>
+
+</body>
+
+</html>
